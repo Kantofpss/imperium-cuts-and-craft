@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Booking happens only via WhatsApp deep link; no in-app scheduling (none is implemented by the business).
+- Brand icons (WhatsApp, Instagram) are local SVGs in src/components/site/brand-icons.tsx; other icons use lucide-react.
