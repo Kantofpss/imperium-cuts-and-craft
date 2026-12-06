@@ -141,7 +141,7 @@ function Index() {
               </div>
             ))}
           </div>
-          <p className="mt-6 text-sm text-muted-foreground">Valores e outros serviços (como tranças) sob consulta pelo WhatsApp.</p>
+          <p className="mt-6 text-sm text-muted-foreground">Valores e outros serviços sob consulta pelo WhatsApp.</p>
         </div>
       </section>
 
